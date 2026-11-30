@@ -53,8 +53,8 @@
     "devDependencies": {
         "@microsoft/api-extractor": "^7.59.4",
         "@types/node": "^26.6.5",
-        "@types/three": "^0.186.0",
-        "three": "^0.186.1",
+        "@types/three": "^0.187.0",
+        "three": "^0.187.0",
         "typescript": "^6.0.3",
         "vite": "^8.3.4",
         "vite-plugin-dts": "^5.1.2",
